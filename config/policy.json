@@ -1,0 +1,43 @@
+{
+  "active_tier": "Hybrid",
+  "default_kem_algorithm": "X25519_MLKEM768",
+  "default_sig_algorithm": "ECDSA_MLDSA65",
+  "tiers": {
+    "Classic": {
+      "default_kem": "X25519",
+      "default_sig": "ECDSA-P256",
+      "kem_algorithms": [
+        "X25519"
+      ],
+      "sig_algorithms": [
+        "ECDSA-P256"
+      ]
+    },
+    "Hybrid": {
+      "default_kem": "X25519_MLKEM768",
+      "default_sig": "ECDSA_MLDSA65",
+      "kem_algorithms": [
+        "X25519_MLKEM768"
+      ],
+      "sig_algorithms": [
+        "ECDSA_MLDSA65"
+      ]
+    },
+    "PurePQC": {
+      "default_kem": "ML-KEM-768",
+      "default_sig": "ML-DSA-65",
+      "kem_algorithms": [
+        "ML-KEM-768"
+      ],
+      "sig_algorithms": [
+        "ML-DSA-65",
+        "SLH-DSA-SHA2-128f"
+      ]
+    }
+  },
+  "disallowed_algorithms": [
+    "RSA-1024",
+    "MD5",
+    "SHA1"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "benchmark_results": [
+    {
+      "algorithm": "X25519",
+      "tier": "Classic",
+      "operation": "KEM",
+      "public_key_size_bytes": 44,
+      "ciphertext_size_bytes": 32,
+      "encapsulate_latency_us": 102,
+      "decapsulate_latency_us": 41
+    },
+    {
+      "algorithm": "X25519_MLKEM768",
+      "tier": "Hybrid",
+      "operation": "KEM",
+      "public_key_size_bytes": 1250,
+      "ciphertext_size_bytes": 1120,
+      "encapsulate_latency_us": 80,
+      "decapsulate_latency_us": 84
+    },
+    {
+      "algorithm": "ML-KEM-768",
+      "tier": "PurePQC",
+      "operation": "KEM",
+      "public_key_size_bytes": 1206,
+      "ciphertext_size_bytes": 1088,
+      "encapsulate_latency_us": 28,
+      "decapsulate_latency_us": 43
+    },
+    {
+      "algorithm": "ECDSA-P256",
+      "tier": "Classic",
+      "operation": "SIGNATURE",
+      "public_key_size_bytes": 91,
+      "signature_size_bytes": 71,
+      "sign_latency_us": 19,
+      "verify_latency_us": 55
+    },
+    {
+      "algorithm": "ECDSA_MLDSA65",
+      "tier": "Hybrid",
+      "operation": "SIGNATURE",
+      "public_key_size_bytes": 2065,
+      "signature_size_bytes": 3387,
+      "sign_latency_us": 498,
+      "verify_latency_us": 111
+    },
+    {
+      "algorithm": "ML-DSA-65",
+      "tier": "PurePQC",
+      "operation": "SIGNATURE",
+      "public_key_size_bytes": 1974,
+      "signature_size_bytes": 3309,
+      "sign_latency_us": 299,
+      "verify_latency_us": 65
+    },
+    {
+      "algorithm": "SLH-DSA-SHA2-128f",
+      "tier": "PurePQC",
+      "operation": "SIGNATURE",
+      "public_key_size_bytes": 50,
+      "signature_size_bytes": 17088,
+      "sign_latency_us": 2771,
+      "verify_latency_us": 173
+    }
+  ]
+}
