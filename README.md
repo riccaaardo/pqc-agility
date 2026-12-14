@@ -76,8 +76,6 @@ pqc-agility-poc/
     ├── CMakeLists.txt                # CMake build configuration
     ├── Makefile                      # Build automation, test, and run targets
     ├── README.md                     # Project overview and quickstart
-    ├── PRESENTATION_GUIDE.md         # Project walkthrough and presentation script
-    ├── ADDING_ALGORITHMS_GUIDE.md    # Instructions to add new algorithms dynamically
     ├── config/
     │   └── policy.json               # Centralized crypto policy (tiers, defaults, blacklist)
     ├── include/
@@ -179,6 +177,3 @@ No, it's a PoC and should be treated as such: a demonstration of the feasibility
 
 ### This just looks like a crypto-agility demo, what does this have to do with pqc-migration?
 The point is that the shift towards PQC is going to be slow and painful. Not all machines support post-quantum algorithms (think about legacy IoT devices!), so having the ability to switch cryptographic regimes in real time is directly related to quantum migration: it's arguably the best practical way to perform it without breaking everything.
-
-### Why is there only one giant commit?
-Because this project was in a subfolder of a private repo, so I created another repo and copy-pasted the whole project.
